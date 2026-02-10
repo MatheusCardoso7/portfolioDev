@@ -57,11 +57,6 @@ p {
   font: var(--subtitle);
 }
 
-.subtitle-purple {
-  font: var(--subtitle);
-  color: var(--purple);
-}
-
 #tools {
   margin-top: 80px;
 }
