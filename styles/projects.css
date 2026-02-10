@@ -15,8 +15,13 @@
 
   min-height: 100vh;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+
+  h2 {
+    margin-bottom: 56px;
+  }
 }
 
 .project-bg {
@@ -35,4 +40,10 @@
 
 #project-grid {
   display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.subtitle-red {
+  margin-bottom: 8px;
 }

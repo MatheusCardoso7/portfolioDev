@@ -39,6 +39,10 @@ h1 {
   font: var(--title-lg);
 }
 
+h2 {
+  font: var(--title-md);
+}
+
 p {
   font: var(--text-sm);
   color: var(--gray-200);
@@ -50,6 +54,7 @@ p {
 
 .subtitle-red {
   color: var(--red);
+  font: var(--subtitle);
 }
 
 .subtitle-purple {
