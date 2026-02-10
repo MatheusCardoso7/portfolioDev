@@ -1,0 +1,38 @@
+#projects {
+  background-color: var(--gray-500);
+  h3 {
+    font: var(--title-sm);
+    margin-bottom: 8px;
+  }
+
+  img {
+    width: 306px;
+    height: 156px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-bg {
+  background-color: var(--gray-400);
+  width: 330px;
+  height: 280px;
+  border-radius: 12px;
+  padding: 12px;
+  border: 1.5px solid transparent;
+  box-sizing: border-box;
+}
+
+.project-bg:hover {
+  border-color: var(--gray-300);
+}
+
+#project-grid {
+  display: grid;
+}

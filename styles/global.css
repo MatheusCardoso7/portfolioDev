@@ -5,7 +5,7 @@
 }
 
 :root {
-  --red-: #e3646e;
+  --red: #e3646e;
   --purple: #bb72e9;
   --blue: #3996db;
   --green: #82bc4f;
@@ -19,9 +19,9 @@
   --gray-600: #0d0e11;
 
   --title-family: "Asap", sans-serif;
-  --tittle-lg: 800 56px/120% var(--title-family);
-  --title-md: 800 24px/120% var(--title-family);
-  --title-sm: 800 16px/120% var(--title-family);
+  --title-lg: 700 56px/120% var(--title-family);
+  --title-md: 700 24px/120% var(--title-family);
+  --title-sm: 700 16px/120% var(--title-family);
 
   --subtitle-family: "Inconsolata", sans-serif;
   --subtitle: 400 20px/120% var(--subtitle-family);
@@ -29,4 +29,34 @@
   --text-family: "Maven Pro", sans-serif;
   --text-md: 400 16px/140% var(--text-family);
   --text-sm: 400 14px/140% var(--text-family);
+}
+
+body {
+  color: var(--gray-100);
+}
+
+h1 {
+  font: var(--title-lg);
+}
+
+p {
+  font: var(--text-sm);
+  color: var(--gray-200);
+}
+
+.subtitle {
+  font: var(--subtitle);
+}
+
+.subtitle-red {
+  color: var(--red);
+}
+
+.subtitle-purple {
+  font: var(--subtitle);
+  color: var(--purple);
+}
+
+#tools {
+  margin-top: 80px;
 }

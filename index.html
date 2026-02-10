@@ -14,9 +14,20 @@
     />
   </head>
   <body>
+    <main class="page">
     <div id="intro">
-      <img src="assets/images/profile_pic.png" alt="imagem de perfil do dev" />
-      <p class="substitle">Hello World! Meu nome é Martina Santos e sou</p>
+      <div class="profile-pic">
+        <img
+          class="profile"
+          src="assets/images/profile_pic.png"
+          alt="imagem de perfil do dev"
+        />
+        <img class="code" src="./assets/icons/Code.svg" alt="" />
+      </div>
+      <p class="subtitle">
+        Hello World! Meu nome é
+        <span class="subtitle-red">Martina Santos</span> e sou
+      </p>
       <h1>Desenvolvedora Fullstack</h1>
       <p>
         Transformo necessidades em aplicações reais, evolventes e funcionais.
@@ -24,42 +35,42 @@
         contribuindo com soluções inovadoras e eficazes para desafios complexos.
       </p>
       <div id="tools">
-        <div id="github">
+        <div id="github" class="devtool">
           <img src="./assets/icons/GitHub.svg" alt="Logo do github" />
           <span>GitHub</span>
         </div>
-        <div id="html5">
+        <div id="html5" class="devtool">
           <img src="./assets/icons/HTML.svg" alt="Logo do HTML5" />
           <span>HTML</span>
         </div>
-        <div id="CSS">
+        <div id="CSS" class="devtool">
           <img src="./assets/icons/CSS.svg" alt="Logo do CSS" />
           <span>CSS</span>
         </div>
-        <div id="Javascript">
+        <div id="Javascript" class="devtool">
           <img src="./assets/icons/JavaScript.svg" alt="Logo do Javascript" />
           <span>Javascript</span>
         </div>
-        <div id="React">
+        <div id="React" class="devtool">
           <img src="./assets/icons/React.svg" alt="Logo do React" />
           <span>React</span>
         </div>
-        <div id="Node.js">
+        <div id="Nodejs" class="devtool">
           <img src="./assets/icons/Node.js.svg" alt="Logo do Node.js" />
           <span>Node.js</span>
         </div>
       </div>
 
-      <img
+      <img class="arrow"
         src="assets/icons/CaretDoubleDown.svg"
         alt="seta dupla apontando para baixo"
       />
     </div>
     <div id="projects">
-      <span class="subtitle">Meu trabalho</span>
+      <p class="subtitle-red"><span>Meu trabalho</span></p>
       <h2>Veja os projetos em destaque</h2>
       <div id="project-grid">
-        <div id="Travelgram">
+        <a href="#"><div id="Travelgram" class="project-bg">  </a>
           <img
             src="./assets/images/Thumbnail_Project-01.png"
             alt="Travelgram"
@@ -69,13 +80,14 @@
             Rede social onde as pessoas mostram os registros de suas viagens
             pelo mundo
           </p>
+        
         </div>
-        <div id="techNews">
+        <div id="techNews" class="project-bg">
           <img src="./assets/images/Thumbnail_Project-02.png" alt="Tech News" />
           <h3>Tech News</h3>
           <p>Homepage de um portal de notícias sobre a área de tecnologia</p>
         </div>
-        <div id="paginaDeReceita">
+        <div id="paginaDeReceita" class="project-bg">
           <img
             src="./assets/images/Thumbnail_Project-03.png"
             alt="Página de Receita"
@@ -83,17 +95,17 @@
           <h3>Página de receita</h3>
           <p>Página com o passo a passo de uma receita para cupcakes</p>
         </div>
-        <div id="Zingen">
+        <div id="Zingen" class="project-bg">
           <img src="./assets/images/Thumbnail_Project-04.png" alt="Zingen" />
           <h3>Zingen</h3>
           <p>Landing Page completa e responsiva de um aplicativo de Karaokê</p>
         </div>
-        <div id="Refund">
+        <div id="Refund" class="project-bg">
           <img src="./assets/images/Thumbnail_Project-05.png" alt="Refund" />
           <h3>Refund</h3>
           <p>Um sistema para pedido e acompanhamento de reembolso</p>
         </div>
-        <div id="paginaDeTurismo">
+        <div id="paginaDeTurismo" class="project-bg">
           <img
             src="./assets/images/Thumbnail_Project-06.png"
             alt="Página de Turismo"
@@ -107,7 +119,7 @@
       </div>
     </div>
     <div id="services">
-      <span class="subtitle">Meus serviços</span>
+      <span class="subtitle-red">Meus serviços</span>
       <h3>Como posso ajudar o seu negócio</h3>
       <div id="services" class="grid">
         <div id="websites">
@@ -131,7 +143,7 @@
       </div>
     </div>
     <div id="contact">
-      <p class="subtitle">Contato</p>
+      <p class="subtitle-purple">Contato</p>
       <h3>Gostou do meu trabalho?</h3>
       <p>Entre em contato ou acompanhe as minhas redes sociais!</p>
 
@@ -170,5 +182,6 @@
         </div>
       </div>
     </div>
+    </main>
   </body>
 </html>
